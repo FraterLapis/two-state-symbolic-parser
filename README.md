@@ -1,7 +1,7 @@
 # The Two-State Mathematical & Symbolic Operating System
 **Author:** Frater Lapis  
 **Version:** 2.0  
-**License:** CC BY-NC-SA 4.0 / Open Source Research
+**License:** MIT license 
 
 ---
 
